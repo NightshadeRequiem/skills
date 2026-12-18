@@ -1,0 +1,432 @@
+{
+ "t01-gold.html": {
+  "n": "01",
+  "name": "金色 · 经典",
+  "mode": "light",
+  "file": "t01-gold.html",
+  "bytes": 22126,
+  "sha256": "faa4442563d4561bb7f4c4b007a1dbd8aa8cffbf4ffcaa461e38d07a1acb9ee2",
+  "fetched_at": "2026-11-04 09:44:48",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t01-gold.html"
+ },
+ "t04-clean-green.html": {
+  "n": "04",
+  "name": "清新绿 · 教程",
+  "mode": "light",
+  "file": "t04-clean-green.html",
+  "bytes": 21968,
+  "sha256": "ea4609067ca6fc8cac9528cb86bd544374742c9702dbc796aaf6488e4f625ef0",
+  "fetched_at": "2026-11-04 09:44:48",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t04-clean-green.html"
+ },
+ "t06-graphite.html": {
+  "n": "06",
+  "name": "石墨极简",
+  "mode": "light",
+  "file": "t06-graphite.html",
+  "bytes": 22159,
+  "sha256": "a6dc4de1cf50df0bfd47cca280f11566c0142a78a07cf631dace0c85b6a08e5d",
+  "fetched_at": "2026-11-04 09:44:48",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t06-graphite.html"
+ },
+ "t02-blue.html": {
+  "n": "02",
+  "name": "蓝色 · 科技",
+  "mode": "light",
+  "file": "t02-blue.html",
+  "bytes": 22343,
+  "sha256": "bc3567193014a3f200fa00d8c7524a8215ce7406dee1efc9e621f277ecc7ae7a",
+  "fetched_at": "2026-11-04 09:44:48",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t02-blue.html"
+ },
+ "t05-red-white.html": {
+  "n": "05",
+  "name": "红白 · 观点",
+  "mode": "light",
+  "file": "t05-red-white.html",
+  "bytes": 22132,
+  "sha256": "11cccfdbfd100c8b663774d9f55531a7cee9da7d55e1645d9f150e02fdb6fa31",
+  "fetched_at": "2026-11-04 09:44:48",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t05-red-white.html"
+ },
+ "t03-dark.html": {
+  "n": "03",
+  "name": "暗夜 · 深色",
+  "mode": "dark",
+  "file": "t03-dark.html",
+  "bytes": 22369,
+  "sha256": "61597ff9b41311fe821376865fd0fa5ec8ceaf6b238316e050da465284aa5bc2",
+  "fetched_at": "2026-11-04 09:44:48",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t03-dark.html"
+ },
+ "t07-zen.html": {
+  "n": "07",
+  "name": "留白禅意",
+  "mode": "light",
+  "file": "t07-zen.html",
+  "bytes": 22150,
+  "sha256": "17ce8db04c44eb7e92af785499a96ef6bc3541607decdbf80e91cac517bfa033",
+  "fetched_at": "2026-11-04 09:44:49",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t07-zen.html"
+ },
+ "t09-olive-notes.html": {
+  "n": "09",
+  "name": "橄榄手记",
+  "mode": "light",
+  "file": "t09-olive-notes.html",
+  "bytes": 22302,
+  "sha256": "a96396f6812a86dec5c5e33f7eaf2ee3abfe11ce7aa38bb7e3c0697a3769ab82",
+  "fetched_at": "2026-11-04 09:44:49",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t09-olive-notes.html"
+ },
+ "t08-receipt.html": {
+  "n": "08",
+  "name": "票据 · 复古",
+  "mode": "light",
+  "file": "t08-receipt.html",
+  "bytes": 22251,
+  "sha256": "aca4f3f1e42caf7b8ca0906bc0a816ad8d9f6564a9b3cb72899383a7ec297cce",
+  "fetched_at": "2026-11-04 09:44:49",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t08-receipt.html"
+ },
+ "t10-ms-blue-purple.html": {
+  "n": "10",
+  "name": "微软蓝紫科技",
+  "mode": "light",
+  "file": "t10-ms-blue-purple.html",
+  "bytes": 22302,
+  "sha256": "dbefebd6453dbaf1680be10ad8b7cda9a7e95afc1250c74a3361ebfde53fa908",
+  "fetched_at": "2026-11-04 09:44:50",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t10-ms-blue-purple.html"
+ },
+ "t12-song-ink.html": {
+  "n": "12",
+  "name": "宋式 · 雅",
+  "mode": "light",
+  "file": "t12-song-ink.html",
+  "bytes": 22280,
+  "sha256": "4bd1099eeb255804ade8179d61d0b3ac10f4c2ce964c771e3cc77d76587fe11b",
+  "fetched_at": "2026-11-04 09:44:50",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t12-song-ink.html"
+ },
+ "t11-dopamine.html": {
+  "n": "11",
+  "name": "多巴胺 · 活力",
+  "mode": "light",
+  "file": "t11-dopamine.html",
+  "bytes": 22392,
+  "sha256": "40cc36be74a30f1a2c8a645a300f79b04797d06af7a62e5ff51d509c61702c04",
+  "fetched_at": "2026-11-04 09:44:50",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t11-dopamine.html"
+ },
+ "t13-neu-soft.html": {
+  "n": "13",
+  "name": "触感拟态 · 温润",
+  "mode": "light",
+  "file": "t13-neu-soft.html",
+  "bytes": 22721,
+  "sha256": "a48573c004933bc3a18e1c11ae357e8aca4a4d280fc899e7a0dae16e0bcde2de",
+  "fetched_at": "2026-11-04 09:44:50",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t13-neu-soft.html"
+ },
+ "t17-collage.html": {
+  "n": "17",
+  "name": "拼贴 · 手帐",
+  "mode": "light",
+  "file": "t17-collage.html",
+  "bytes": 21524,
+  "sha256": "e8538d67180958abf64c3fa0fc3bce97f9f663552cabd9c96f6895ec22fe28ea",
+  "fetched_at": "2026-11-04 09:44:50",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t17-collage.html"
+ },
+ "t14-neo-brutalism.html": {
+  "n": "14",
+  "name": "新丑风 · 粗野",
+  "mode": "light",
+  "file": "t14-neo-brutalism.html",
+  "bytes": 22576,
+  "sha256": "74db0f39f3a376f5da2430524efd36800c8c2444b6e75bca1e319d2685b725ba",
+  "fetched_at": "2026-11-04 09:44:51",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t14-neo-brutalism.html"
+ },
+ "t18-guochao.html": {
+  "n": "18",
+  "name": "先锋国潮",
+  "mode": "light",
+  "file": "t18-guochao.html",
+  "bytes": 22132,
+  "sha256": "49fc3d5969b04e131421d933de3ae0f404234fab6f6bacf2e12ae798784cd25e",
+  "fetched_at": "2026-11-04 09:44:51",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t18-guochao.html"
+ },
+ "t19-dreamglow.html": {
+  "n": "19",
+  "name": "浮光幻梦",
+  "mode": "light",
+  "file": "t19-dreamglow.html",
+  "bytes": 22414,
+  "sha256": "c2755eac6634e322a08bd03ddf7ba2e66d17e0a77c1f1d43f2e937963bc2e7d5",
+  "fetched_at": "2026-11-04 09:44:51",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t19-dreamglow.html"
+ },
+ "t16-maximalism.html": {
+  "n": "16",
+  "name": "极繁 · 叠层",
+  "mode": "light",
+  "file": "t16-maximalism.html",
+  "bytes": 22282,
+  "sha256": "ab8c8ba9098d869524f982d3a8adbd7b2b5762a75e0133d04446a83ef4a7d446",
+  "fetched_at": "2026-11-04 09:44:51",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t16-maximalism.html"
+ },
+ "t20-milestone-clean-light.html": {
+  "n": "20",
+  "name": "清隽阅读 · 浅色",
+  "mode": "light",
+  "file": "t20-milestone-clean-light.html",
+  "bytes": 19083,
+  "sha256": "f29ff1d1ad5462a1fe0324d6d582829264802ac6938475fbf318bfaee2f6126f",
+  "fetched_at": "2026-11-04 09:44:52",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t20-milestone-clean-light.html"
+ },
+ "t15-y3k.html": {
+  "n": "15",
+  "name": "Y3K · 赛博液态",
+  "mode": "light",
+  "file": "t15-y3k.html",
+  "bytes": 21532,
+  "sha256": "febdeb0095eadf647adc2e3efdfe78c41e0f889ba2affd11f01e1baa59b84db4",
+  "fetched_at": "2026-11-04 09:44:52",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t15-y3k.html"
+ },
+ "t22-milestone-business-light.html": {
+  "n": "22",
+  "name": "商务报告 · 浅色",
+  "mode": "light",
+  "file": "t22-milestone-business-light.html",
+  "bytes": 19910,
+  "sha256": "aeedbd7e2cff060b9df7a4600beffe6dbec15c1100732298f1799a10398f50f0",
+  "fetched_at": "2026-11-04 09:44:52",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t22-milestone-business-light.html"
+ },
+ "t21-milestone-clean-dark.html": {
+  "n": "21",
+  "name": "清隽阅读 · 深色",
+  "mode": "dark",
+  "file": "t21-milestone-clean-dark.html",
+  "bytes": 19180,
+  "sha256": "1d581da159f26e3dd88dfb641287305c585bea6817fa5e1b1beb00ee508b96f8",
+  "fetched_at": "2026-11-04 09:44:52",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t21-milestone-clean-dark.html"
+ },
+ "t24-milestone-technical-light.html": {
+  "n": "24",
+  "name": "技术文档 · 浅色",
+  "mode": "light",
+  "file": "t24-milestone-technical-light.html",
+  "bytes": 20076,
+  "sha256": "5a52ea2c193dcae017909e1ee42fb411745f443ae0e0a6968a1a198288bbc35a",
+  "fetched_at": "2026-11-04 09:44:53",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t24-milestone-technical-light.html"
+ },
+ "t25-milestone-technical-dark.html": {
+  "n": "25",
+  "name": "技术文档 · 深色",
+  "mode": "dark",
+  "file": "t25-milestone-technical-dark.html",
+  "bytes": 20168,
+  "sha256": "fd647ff5e6074412ce840649dc278993eba232d23bc6e8706809720ef9a8f3e7",
+  "fetched_at": "2026-11-04 09:44:53",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t25-milestone-technical-dark.html"
+ },
+ "t27-milestone-social-light.html": {
+  "n": "27",
+  "name": "社交长图 · 浅色",
+  "mode": "light",
+  "file": "t27-milestone-social-light.html",
+  "bytes": 20066,
+  "sha256": "e56a675d651a61a1a1b2d46129c0be5b5f4821d1c3dbd392e56eed4088e207a9",
+  "fetched_at": "2026-11-04 09:44:53",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t27-milestone-social-light.html"
+ },
+ "t26-milestone-darkcode-dark.html": {
+  "n": "26",
+  "name": "暗夜代码 · 深色",
+  "mode": "dark",
+  "file": "t26-milestone-darkcode-dark.html",
+  "bytes": 19723,
+  "sha256": "86a72b8ca5f692ccf6a9c3ee46bffd8e9a08308980ad6711e03fcf3fa89d83db",
+  "fetched_at": "2026-11-04 09:44:53",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t26-milestone-darkcode-dark.html"
+ },
+ "t23-milestone-business-dark.html": {
+  "n": "23",
+  "name": "商务报告 · 深色",
+  "mode": "dark",
+  "file": "t23-milestone-business-dark.html",
+  "bytes": 20012,
+  "sha256": "5137c0017c676044d7bc0a817590987a81becb1e5f6db0d270082deff36c0021",
+  "fetched_at": "2026-11-04 09:44:54",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t23-milestone-business-dark.html"
+ },
+ "t28-milestone-social-dark.html": {
+  "n": "28",
+  "name": "社交长图 · 深色",
+  "mode": "dark",
+  "file": "t28-milestone-social-dark.html",
+  "bytes": 20162,
+  "sha256": "295a17da3e886bd6ccd3c0bf06f5f55fa21b519a2d21bac9ac098d29e0a35b84",
+  "fetched_at": "2026-11-04 09:44:54",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t28-milestone-social-dark.html"
+ },
+ "t29-milestone-academic-light.html": {
+  "n": "29",
+  "name": "学术论文 · 浅色",
+  "mode": "light",
+  "file": "t29-milestone-academic-light.html",
+  "bytes": 19835,
+  "sha256": "2a2ea9ef8fa099389294e9cbe7885e3e4566d7af162105bb64c9a53173c4a678",
+  "fetched_at": "2026-11-04 09:44:54",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t29-milestone-academic-light.html"
+ },
+ "t31-milestone-wechat-dark.html": {
+  "n": "31",
+  "name": "公众号文章 · 深色",
+  "mode": "dark",
+  "file": "t31-milestone-wechat-dark.html",
+  "bytes": 19813,
+  "sha256": "b148009103722b454f4edd2b3edf3de33ec85557849a7e2b4ec1aa14b9354a80",
+  "fetched_at": "2026-11-04 09:44:55",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t31-milestone-wechat-dark.html"
+ },
+ "t34-milestone-aireport-light.html": {
+  "n": "34",
+  "name": "AI 报告 · 浅色",
+  "mode": "light",
+  "file": "t34-milestone-aireport-light.html",
+  "bytes": 20576,
+  "sha256": "9642c6323a883043b6b0f211b243443cc4c8bbadfc6d4245b0af9ea79d563275",
+  "fetched_at": "2026-11-04 09:44:55",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t34-milestone-aireport-light.html"
+ },
+ "t32-milestone-magazine-light.html": {
+  "n": "32",
+  "name": "杂志随笔 · 浅色",
+  "mode": "light",
+  "file": "t32-milestone-magazine-light.html",
+  "bytes": 19110,
+  "sha256": "c5c0cda6089e091898264fc3fe662e6a18896a0e5661e7dfb815cf355e22de4b",
+  "fetched_at": "2026-11-04 09:44:55",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t32-milestone-magazine-light.html"
+ },
+ "t35-milestone-aireport-dark.html": {
+  "n": "35",
+  "name": "AI 报告 · 深色",
+  "mode": "dark",
+  "file": "t35-milestone-aireport-dark.html",
+  "bytes": 20669,
+  "sha256": "d44e2d94c8e962545e3d30247e90c6a89398bde667df5a7e118c6062a041ff17",
+  "fetched_at": "2026-11-04 09:44:55",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t35-milestone-aireport-dark.html"
+ },
+ "t36-milestone-euro-light.html": {
+  "n": "36",
+  "name": "欧式古典 · 浅色",
+  "mode": "light",
+  "file": "t36-milestone-euro-light.html",
+  "bytes": 20160,
+  "sha256": "af2768c6799e27732796e94a41acc10a5feb707641cebe34b48cbc5f000ea847",
+  "fetched_at": "2026-11-04 09:44:55",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t36-milestone-euro-light.html"
+ },
+ "t33-milestone-magazine-dark.html": {
+  "n": "33",
+  "name": "杂志随笔 · 深色",
+  "mode": "dark",
+  "file": "t33-milestone-magazine-dark.html",
+  "bytes": 19218,
+  "sha256": "af5929ac82bc6500c0106995160d750790490fe0c41cc96cc5d46fa2b5eca2de",
+  "fetched_at": "2026-11-04 09:44:55",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t33-milestone-magazine-dark.html"
+ },
+ "t38-milestone-cnclassic-light.html": {
+  "n": "38",
+  "name": "中式古典 · 浅色",
+  "mode": "light",
+  "file": "t38-milestone-cnclassic-light.html",
+  "bytes": 20028,
+  "sha256": "8d4e31e0fe25a6339e9085d0c528cbd2e0c3ca7e29e88243e55b708a42e292e4",
+  "fetched_at": "2026-11-04 09:44:56",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t38-milestone-cnclassic-light.html"
+ },
+ "t37-milestone-euro-dark.html": {
+  "n": "37",
+  "name": "欧式古典 · 深色",
+  "mode": "dark",
+  "file": "t37-milestone-euro-dark.html",
+  "bytes": 20266,
+  "sha256": "4d66f15fd1941e7dd0c362a6d844e69d3402b88909fb02f6e1719d7e14374ccb",
+  "fetched_at": "2026-11-04 09:44:56",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t37-milestone-euro-dark.html"
+ },
+ "t39-milestone-cnclassic-dark.html": {
+  "n": "39",
+  "name": "中式古典 · 深色",
+  "mode": "dark",
+  "file": "t39-milestone-cnclassic-dark.html",
+  "bytes": 20113,
+  "sha256": "1820bb15ed1446529a46dc62ed0ca8262b9cb71d2dc6666fe6e6da7958d6d605",
+  "fetched_at": "2026-11-04 09:44:57",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t39-milestone-cnclassic-dark.html"
+ },
+ "t42-milestone-poster-light.html": {
+  "n": "42",
+  "name": "前卫海报 · 浅色",
+  "mode": "light",
+  "file": "t42-milestone-poster-light.html",
+  "bytes": 19978,
+  "sha256": "22d4e86b2277f27f448149923f4b1a727192be748bdb8bb5ac8ccad37c92c60c",
+  "fetched_at": "2026-11-04 09:44:57",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t42-milestone-poster-light.html"
+ },
+ "t40-milestone-cnvertical-light.html": {
+  "n": "40",
+  "name": "中式竖排 · 浅色",
+  "mode": "light",
+  "file": "t40-milestone-cnvertical-light.html",
+  "bytes": 19464,
+  "sha256": "ede4bf27494fc75f545928186e9111dd96a80311f7e40bc9cdc1b92d048b7a52",
+  "fetched_at": "2026-11-04 09:44:57",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t40-milestone-cnvertical-light.html"
+ },
+ "t41-milestone-cnvertical-dark.html": {
+  "n": "41",
+  "name": "中式竖排 · 深色",
+  "mode": "dark",
+  "file": "t41-milestone-cnvertical-dark.html",
+  "bytes": 19534,
+  "sha256": "15e208246dc1009af7349b678f37b26c835c821aa39bce56129edb06d6424348",
+  "fetched_at": "2026-11-04 09:44:57",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t41-milestone-cnvertical-dark.html"
+ },
+ "t43-milestone-poster-dark.html": {
+  "n": "43",
+  "name": "前卫海报 · 深色",
+  "mode": "dark",
+  "file": "t43-milestone-poster-dark.html",
+  "bytes": 20091,
+  "sha256": "4bea02992188fcf08260961988e319ff37898e2769c31a8e6f7a2a5ef0cbbeb3",
+  "fetched_at": "2026-11-04 09:44:57",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t43-milestone-poster-dark.html"
+ },
+ "t30-milestone-wechat-light.html": {
+  "n": "30",
+  "name": "公众号文章 · 浅色",
+  "mode": "light",
+  "file": "t30-milestone-wechat-light.html",
+  "bytes": 19692,
+  "sha256": "9db501874a0e466eef0f91251a7412cc9b9efc335651dcf3548bac00c016e408",
+  "fetched_at": "本地既有（无拉取时间记录）",
+  "source": "https://dshdisk.acks.com.cn/muse/wechat-templates/t30-milestone-wechat-light.html"
+ }
+}

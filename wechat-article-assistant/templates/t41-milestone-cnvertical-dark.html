@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>模板 41 · 中式竖排 · 深色 — 微信排版模板库</title>
+<!--
+{
+ "spec": "TEMPLATE-SPEC v1",
+ "n": "41",
+ "id": "t41",
+ "themeId": "milestone-cnvertical-dark",
+ "name": "中式竖排 · 深色",
+ "accent": "#C2453B",
+ "mode": "dark",
+ "description": "深色竖排，适合氛围感国风内容",
+ "elementStyles": {
+  "section": "color:rgb(221, 209, 185);background-color:rgb(21, 17, 11);font-size:19px;line-height:41.8px;letter-spacing:2.28px;padding:24px 20px;font-family:'Noto Serif SC', serif;max-width:100%;overflow-wrap:anywhere",
+  "h1": "color:rgb(239, 227, 205);font-size:38px;line-height:53.2px;letter-spacing:6.84px;padding:0px 0px 0px 12px;margin:24px 0px 16px 0px;border-left:2px solid rgb(194, 69, 59);font-family:'Ma Shan Zheng', 'Noto Serif SC', serif",
+  "p": "color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:0.1px;margin:0px 0px 18px 0px;font-family:'Noto Serif SC', serif",
+  "h2": "color:rgb(201, 92, 83);font-size:26.6px;font-weight:600;line-height:37.24px;letter-spacing:2.66px;padding:0px 0px 0px 12px;margin:24px 0px 16px 0px;border-left:2px solid rgb(194, 69, 59);font-family:'Ma Shan Zheng', 'Noto Serif SC', serif",
+  "h3": "color:rgb(239, 227, 205);font-size:20px;font-weight:600;line-height:28px;letter-spacing:2.28px;padding:0px 0px 0px 12px;margin:24px 0px 16px 0px;border-left:2px solid rgb(194, 69, 59);font-family:'Ma Shan Zheng', 'Noto Serif SC', serif",
+  "ul": "color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;padding:0px 0px 0px 26.6px;margin:17.1px 0px;font-family:'Noto Serif SC', serif;list-style-type:disc",
+  "li": "color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:7.22px 0px;font-family:'Noto Serif SC', serif;list-style-type:disc",
+  "ol": "color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;padding:0px 0px 0px 26.6px;margin:17.1px 0px;font-family:'Noto Serif SC', serif;list-style-type:decimal",
+  "blockquote": "color:rgb(152, 139, 116);font-size:19px;line-height:41.8px;letter-spacing:2.28px;padding:12px 16px;margin:24px 0px;border-left:2px solid rgb(194, 69, 59);font-family:'Noto Serif SC', serif",
+  "pre": "color:rgb(221, 209, 185);background-color:rgb(16, 11, 7);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:24px 0px;border-radius:8px;border-top:1px solid rgb(194, 69, 59);border-right:1px solid rgb(194, 69, 59);border-bottom:1px solid rgb(194, 69, 59);border-left:1px solid rgb(194, 69, 59);font-family:monospace;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2;text-indent:0",
+  "table": "color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;margin:24px 0px;border-top:1px solid rgb(194, 69, 59);border-right:1px solid rgb(194, 69, 59);border-bottom:1px solid rgb(194, 69, 59);border-left:1px solid rgb(194, 69, 59);font-family:'Noto Serif SC', serif;border-collapse:collapse;width:100%",
+  "hr": "color:rgb(128, 128, 128);background-color:rgb(90, 38, 30);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:38px 0px;font-family:'Noto Serif SC', serif"
+ },
+ "notes": [
+  "elementStyles 为样例文章中各标签首次出现的内联样式原文，排版新文章时直接复用这些样式字符串。",
+  "微信铁律：成品 HTML 中不得出现 &#39;（已在本库中全局替换为直引号）；<svg> 装饰在粘贴进公众号后会被剥离，属预期行为；所有样式必须内联，<style> 与 class 在粘贴后无效。",
+  "mode=dark 的模板建议仅用于预览/H5，粘贴到白色底的公众号编辑器效果不佳，选用时请提醒作者。"
+ ]
+}
+-->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef0f3;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans SC',sans-serif;color:#333}
+.page{display:flex;max-width:1240px;margin:0 auto;min-height:100vh;align-items:flex-start}
+.sidebar{width:300px;flex:none;position:sticky;top:0;height:100vh;overflow:auto;background:#fff;border-right:1px solid #e5e7eb;padding:28px 24px}
+.sidebar h2{font-size:18px;margin:0 0 6px}
+.sidebar .tno{font-size:12px;color:#999;letter-spacing:1px}
+.sidebar .desc{font-size:13px;line-height:1.8;color:#666;margin:12px 0}
+.sidebar .meta{font-size:12px;color:#999;margin:4px 0}
+.swatch{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin:0 4px}
+.copy-btn{display:block;width:100%;margin:18px 0 10px;padding:13px 0;border:none;border-radius:10px;background:#07c160;color:#fff;font-size:15px;font-weight:600;cursor:pointer}
+.copy-btn:hover{background:#06ad56}
+.hint{font-size:12px;line-height:1.9;color:#999}
+.hint b{color:#666}
+.article-stage{flex:1;display:flex;justify-content:center;padding:36px 24px}
+.phone{width:430px;max-width:100%;background:#fff;border-radius:6px;box-shadow:0 8px 40px rgba(0,0,0,.10);overflow:hidden}
+#article{width:100%}
+@media(max-width:900px){.page{flex-direction:column}.sidebar{width:100%;height:auto;position:static;border-right:none;border-bottom:1px solid #e5e7eb}}
+</style>
+</head>
+<body>
+<div class="page">
+  <aside class="sidebar">
+    <div class="tno">TEMPLATE 41 / 共 43</div>
+    <h2>中式竖排 · 深色</h2>
+    <p class="desc">深色竖排，适合氛围感国风内容</p>
+    <p class="meta">主题色 <span class="swatch" style="background:#C2453B"></span>#C2453B</p>
+    <p class="meta">深色模式（建议仅预览/H5）</p>
+    <button class="copy-btn" id="copyBtn">一键复制到公众号</button>
+    <p class="hint" id="copyMsg"></p>
+    <p class="hint"><b>使用方法：</b>点击上方按钮复制排版内容 → 去微信公众号后台新建文章 → 在编辑器中粘贴 → 检查效果后保存为草稿。</p>
+    <p class="hint"><b>给 AI：</b>本文件头部注释含 TEMPLATE-SPEC（含各元素内联样式原文），可直接复用排版新文章。</p>
+    <p class="hint"><a href="index.html">← 返回模板列表</a></p>
+  </aside>
+  <div class="article-stage">
+    <div class="phone">
+      <div id="article">
+<section style="color:rgb(221, 209, 185);background-color:rgb(21, 17, 11);font-size:19px;line-height:41.8px;letter-spacing:2.28px;padding:24px 20px;font-family:'Noto Serif SC', serif;max-width:100%;overflow-wrap:anywhere"><h1 style="color:rgb(239, 227, 205);font-size:38px;line-height:53.2px;letter-spacing:6.84px;padding:0px 0px 0px 12px;margin:24px 0px 16px 0px;border-left:2px solid rgb(194, 69, 59);font-family:'Ma Shan Zheng', 'Noto Serif SC', serif">排版样式预览 · 一级标题</h1><section style="color:rgb(221, 209, 185);font-size:19px;line-height:0px;letter-spacing:2.28px;text-align:center;margin:0px 18px 0px 10px;font-family:'Noto Serif SC', serif;max-width:100%;overflow-wrap:anywhere"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="72px" height="80px" fill="none" stroke="#C2453B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M88 8h64v62H88Z"></path><path d="M99 8v62M93 15h12M93 28h12M93 41h12M93 54h12M93 66h12M112 21v35M126 21v23M140 21v35"></path></svg></section>
+<p style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:0.1px;margin:0px 0px 18px 0px;font-family:'Noto Serif SC', serif">这是正文段落示例，用来展示正文的字号、行高、段间距与对齐方式。同一段落内会出现<strong style="color:rgb(202, 94, 85);font-size:19px;font-weight:700;line-height:41.8px;letter-spacing:0.1px;font-family:'Noto Serif SC', serif">加粗文字</strong>、<em style="color:rgb(221, 209, 185);font-size:19px;font-style:italic;line-height:41.8px;letter-spacing:0.1px;font-family:'Noto Serif SC', serif">斜体文字</em>、行内代码 <code style="color:rgb(221, 209, 185);background-color:rgb(35, 25, 16);font-size:16.34px;line-height:35.948px;letter-spacing:0.1px;padding:1.9608px 6.536px;border-radius:4px;border-top:1px solid rgb(59, 53, 44);border-right:1px solid rgb(59, 53, 44);border-bottom:1px solid rgb(59, 53, 44);border-left:1px solid rgb(59, 53, 44);font-family:'JetBrains Mono', monospace">const x = 1</code>，以及<a href="https://example.com/" style="color:rgb(120, 128, 136);font-size:19px;line-height:41.8px;letter-spacing:0.1px;border-bottom:1px solid rgb(59, 53, 44);font-family:'Noto Serif SC', serif">链接文字</a>，检验行内样式的完整度。</p>
+<h2 style="color:rgb(201, 92, 83);font-size:26.6px;font-weight:600;line-height:37.24px;letter-spacing:2.66px;padding:0px 0px 0px 12px;margin:24px 0px 16px 0px;border-left:2px solid rgb(194, 69, 59);font-family:'Ma Shan Zheng', 'Noto Serif SC', serif">二级标题示例</h2>
+<p style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:0.1px;margin:0px 0px 18px 0px;font-family:'Noto Serif SC', serif">二级标题通常是文章的章节划分，主题会给它独特的装饰，比如色块、底边线或编号样式。</p>
+<h3 style="color:rgb(239, 227, 205);font-size:20px;font-weight:600;line-height:28px;letter-spacing:2.28px;padding:0px 0px 0px 12px;margin:24px 0px 16px 0px;border-left:2px solid rgb(194, 69, 59);font-family:'Ma Shan Zheng', 'Noto Serif SC', serif">三级标题示例</h3>
+<p style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:0.1px;margin:0px 0px 18px 0px;font-family:'Noto Serif SC', serif">三级标题用于小节划分，样式比二级标题更克制，常用于长文的细节结构。</p>
+<ul style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;padding:0px 0px 0px 26.6px;margin:17.1px 0px;font-family:'Noto Serif SC', serif;list-style-type:disc">
+<li style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:7.22px 0px;font-family:'Noto Serif SC', serif;list-style-type:disc">无序列表第一项：展示列表符号与缩进</li>
+<li style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:7.22px 0px;font-family:'Noto Serif SC', serif;list-style-type:disc">无序列表第二项：列表项之间的纵向间距</li>
+<li style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:7.22px 0px;font-family:'Noto Serif SC', serif;list-style-type:disc">无序列表第三项：嵌套列表<ul style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;padding:0px 0px 0px 26.6px;margin:17.1px 0px;font-family:'Noto Serif SC', serif;list-style-type:disc">
+<li style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:7.22px 0px;font-family:'Noto Serif SC', serif;list-style-type:disc">嵌套子项一</li>
+<li style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:7.22px 0px;font-family:'Noto Serif SC', serif;list-style-type:disc">嵌套子项二</li>
+</ul>
+</li>
+</ul>
+<ol style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;padding:0px 0px 0px 26.6px;margin:17.1px 0px;font-family:'Noto Serif SC', serif;list-style-type:decimal">
+<li style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:7.22px 0px;font-family:'Noto Serif SC', serif;list-style-type:decimal">有序列表第一项</li>
+<li style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:7.22px 0px;font-family:'Noto Serif SC', serif;list-style-type:decimal">有序列表第二项</li>
+<li style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:7.22px 0px;font-family:'Noto Serif SC', serif;list-style-type:decimal">有序列表第三项</li>
+</ol>
+<blockquote style="color:rgb(152, 139, 116);font-size:19px;line-height:41.8px;letter-spacing:2.28px;padding:12px 16px;margin:24px 0px;border-left:2px solid rgb(194, 69, 59);font-family:'Noto Serif SC', serif">
+<p style="color:rgb(152, 139, 116);font-size:19px;line-height:41.8px;letter-spacing:0.1px;margin:0px 0px 18px 0px;font-family:'Noto Serif SC', serif">引用块示例：引用文字通常有左侧边框或背景色，用来呈现名言、金句或重点提示。这是检验主题细节质感的好地方，好的引用样式能让金句跳出来。</p>
+</blockquote>
+<pre style="color:rgb(221, 209, 185);background-color:rgb(16, 11, 7);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:24px 0px;border-radius:8px;border-top:1px solid rgb(194, 69, 59);border-right:1px solid rgb(194, 69, 59);border-bottom:1px solid rgb(194, 69, 59);border-left:1px solid rgb(194, 69, 59);font-family:monospace;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2;text-indent:0"><code style="color:rgb(221, 209, 185);font-size:13px;line-height:22.1px;letter-spacing:2.28px;text-align:left;padding:16px;font-family:Menlo, Consolas, monospace;display:block;white-space:pre-wrap;overflow-wrap:anywhere;text-indent:0"><span style="color:rgb(170, 160, 141);font-size:13px;line-height:22.1px;letter-spacing:2.28px;text-align:left;font-family:Menlo, Consolas, monospace"># 代码块示例</span>
+<span style="color:rgb(200, 88, 78);font-size:13px;line-height:22.1px;letter-spacing:2.28px;text-align:left;font-family:Menlo, Consolas, monospace">def</span> hello<span style="color:rgb(221, 209, 185);font-size:13px;line-height:22.1px;letter-spacing:2.28px;text-align:left;font-family:Menlo, Consolas, monospace">(</span>name<span style="color:rgb(221, 209, 185);font-size:13px;line-height:22.1px;letter-spacing:2.28px;text-align:left;font-family:Menlo, Consolas, monospace">:</span> str<span style="color:rgb(221, 209, 185);font-size:13px;line-height:22.1px;letter-spacing:2.28px;text-align:left;font-family:Menlo, Consolas, monospace">)</span> <span style="color:rgb(221, 209, 185);font-size:13px;line-height:22.1px;letter-spacing:2.28px;text-align:left;font-family:Menlo, Consolas, monospace">-&gt;</span> str<span style="color:rgb(221, 209, 185);font-size:13px;line-height:22.1px;letter-spacing:2.28px;text-align:left;font-family:Menlo, Consolas, monospace">:</span>
+    <span style="color:rgb(200, 88, 78);font-size:13px;line-height:22.1px;letter-spacing:2.28px;text-align:left;font-family:Menlo, Consolas, monospace">return</span> f<span style="color:rgb(221, 209, 185);font-size:13px;line-height:22.1px;letter-spacing:2.28px;text-align:left;font-family:Menlo, Consolas, monospace">&quot;Hello, {name}!&quot;</span></code></pre>
+<table style="color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;margin:24px 0px;border-top:1px solid rgb(194, 69, 59);border-right:1px solid rgb(194, 69, 59);border-bottom:1px solid rgb(194, 69, 59);border-left:1px solid rgb(194, 69, 59);font-family:'Noto Serif SC', serif;border-collapse:collapse;width:100%">
+<thead style="color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;font-family:'Noto Serif SC', serif">
+<tr style="color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;font-family:'Noto Serif SC', serif">
+<th style="color:rgb(239, 227, 205);background-color:rgb(30, 23, 16);font-size:17.1px;font-weight:600;line-height:37.62px;letter-spacing:2.28px;text-align:left;padding:11.97px 11.115px;border-bottom:1px solid rgb(194, 69, 59);font-family:'Noto Serif SC', serif">表头一</th>
+<th style="color:rgb(239, 227, 205);background-color:rgb(30, 23, 16);font-size:17.1px;font-weight:600;line-height:37.62px;letter-spacing:2.28px;text-align:left;padding:11.97px 11.115px;border-bottom:1px solid rgb(194, 69, 59);font-family:'Noto Serif SC', serif">表头二</th>
+<th style="color:rgb(239, 227, 205);background-color:rgb(30, 23, 16);font-size:17.1px;font-weight:600;line-height:37.62px;letter-spacing:2.28px;text-align:left;padding:11.97px 11.115px;border-bottom:1px solid rgb(194, 69, 59);font-family:'Noto Serif SC', serif">表头三</th>
+</tr>
+</thead>
+<tbody style="color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;font-family:'Noto Serif SC', serif"><tr style="color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;font-family:'Noto Serif SC', serif">
+<td style="color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;padding:11.97px 11.115px;border-bottom:1px solid rgb(194, 69, 59);font-family:'Noto Serif SC', serif">单元格</td>
+<td style="color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;padding:11.97px 11.115px;border-bottom:1px solid rgb(194, 69, 59);font-family:'Noto Serif SC', serif">单元格</td>
+<td style="color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;padding:11.97px 11.115px;border-bottom:1px solid rgb(194, 69, 59);font-family:'Noto Serif SC', serif">单元格</td>
+</tr>
+<tr style="color:rgb(221, 209, 185);background-color:rgb(25, 19, 9);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;font-family:'Noto Serif SC', serif">
+<td style="color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;padding:11.97px 11.115px;font-family:'Noto Serif SC', serif">单元格</td>
+<td style="color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;padding:11.97px 11.115px;font-family:'Noto Serif SC', serif">单元格</td>
+<td style="color:rgb(221, 209, 185);font-size:17.1px;line-height:37.62px;letter-spacing:2.28px;padding:11.97px 11.115px;font-family:'Noto Serif SC', serif">单元格</td>
+</tr>
+</tbody></table>
+<p style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:0.1px;margin:0px 0px 18px 0px;font-family:'Noto Serif SC', serif"><span style="display:block;font-size:13px;color:#666;background:#f5f5f5;padding:18px;text-align:center;line-height:1.7">图片：插图占位（请在公众号后台重新上传）</span></p>
+<hr style="color:rgb(128, 128, 128);background-color:rgb(90, 38, 30);font-size:19px;line-height:41.8px;letter-spacing:2.28px;margin:38px 0px;font-family:'Noto Serif SC', serif">
+<p style="color:rgb(221, 209, 185);font-size:19px;line-height:41.8px;letter-spacing:0.1px;margin:0px 0px 18px 0px;font-family:'Noto Serif SC', serif">以上是分隔线。最后一段结尾文字，用来收束整篇预览，检验段落收尾的留白。</p>
+</section>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+document.getElementById('copyBtn').addEventListener('click', async function(){
+  var article = document.getElementById('article');
+  var html = article.innerHTML.replace(/&#39;/g, "'").replace(/&#x27;/g, "'");
+  var done = function(msg){ var el=document.getElementById('copyMsg'); el.textContent=msg; el.style.color='#07c160'; };
+  try {
+    var blob = new Blob([html], {type:'text/html'});
+    var text = new Blob([article.innerText], {type:'text/plain'});
+    await navigator.clipboard.write([new ClipboardItem({'text/html':blob,'text/plain':text})]);
+    done('已复制！去公众号后台新建文章，在编辑器里粘贴即可。');
+  } catch(e) {
+    try {
+      var range = document.createRange(); range.selectNode(article);
+      var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+      document.execCommand('copy'); sel.removeAllRanges();
+      done('已复制（兼容模式）！去公众号后台粘贴吧。');
+    } catch(e2){ var el=document.getElementById('copyMsg'); el.textContent='复制失败：'+e2; el.style.color='#c00'; }
+  }
+});
+</script>
+</body>
+</html>
